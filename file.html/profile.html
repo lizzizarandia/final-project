@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkiVerse profile</title>
+    <link rel="stylesheet" href="./header-footer.css" />
+    <link rel="stylesheet" href="./profile.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Moirai+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Modak&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <nav>
+          <ul class="links">
+            <li><a href="./products.html">products</a></li>
+            <li>
+              <a href="./cart.html">cart (<span id="cart-count">0</span>) </a>
+            </li>
+            <li>
+              <a href="./profile.html">profile</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="h1">
+        <h1>SkiVerse</h1>
+        <p>international shipping available</p>
+      </div>
+      <div>
+        <nav>
+          <ul class="icons">
+            <li>
+              <a href="ig">
+                <img src="./assets/instagram (2).png" alt="ig" width="20px" />
+              </a>
+            </li>
+            <li>
+              <a href="fb">
+                <img src="./assets/facebook (1).png" alt="fb" width="20px" />
+              </a>
+            </li>
+            <li>
+              <a href="tik-tok">
+                <img src="./assets/tik-tok.png" alt="x" width="20px" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <img
+        src="./assets/menu (2).png"
+        alt="menu"
+        width="30px"
+        class="burger-icon"
+      />
+    </header>
+    <main>
+      <div class="profile-container">
+        <h2>User profile</h2>
+        <div class="center">
+          <img
+            src="https://cdn.pixabay.com/photo/2020/07/01/12/58/icon-5359553_1280.png"
+            alt="profile"
+            width="180px"
+            class="user-pic"
+          />
+          <div id="profile-information">
+            <p><strong>Name:</strong> <span id="name"></span></p>
+            <p><strong>email:</strong> <span id="email"></span></p>
+            <p>
+              <strong>Registration date:</strong> <span id="reg-date"></span>
+            </p>
+          </div>
+        </div>
+        <button id="edit-profile">Edit profile</button>
+      </div>
+
+      <div id="edit-modal" class="modal" style="display: none">
+        <div class="modal-content">
+          <h3>EDIT PROFILE</h3>
+          <label>Name: <input type="text" id="edit-name" /></label>
+          <label>Email: <input type="text" id="edit-email" /></label>
+          <button id="save-profile">save</button>
+          <button id="cancel-profile">cancel</button>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-flex">
+        <h2 class="slogan">
+          SkiVerse designed for the cold, built for motion, and made to last
+          beyond the season.
+        </h2>
+        <div class="footer-part1">
+          <h4 class="footer-titles">Stay in the know</h4>
+          <p class="text">
+            Be the first to discover new drops, special offers, and all things
+            SkiVerse
+          </p>
+          <div class="email">
+            <input
+              type="text"
+              id="footerInput"
+              class="footer-input"
+              placeholder="Your email"
+            />
+            <button class="button">></button>
+          </div>
+          <p class="text">
+            By submitting your email you agree to receive recurring automated
+            marketing messages from SkiVerse.
+          </p>
+          <h4 class="footer-titles">
+            Text SkiVerse to 68805 to never miss a drop!
+          </h4>
+          <p class="text">
+            By texting SkiVerse to 68805, you agree to receive recurring
+            automated promotional and personalized marketing text messages (e.g.
+            cart reminders) from SkiVerse at the cell number used when signing
+            up. Consent is not a condition of any purchase. Reply HELP for help
+            and STOP to cancel. Msg frequency varies. Msg & data rates may
+            apply. View Terms & Privacy.
+          </p>
+        </div>
+      </div>
+      <div class="icons-footer">
+        <nav>
+          <ul class="icons-footer">
+            <li>
+              <a href="ig">
+                <img src="./assets/instagram (3).png" alt="ig" width="30px" />
+              </a>
+            </li>
+            <li>
+              <a href="fb">
+                <img src="./assets/facebook (2).png" alt="fb" width="30px" />
+              </a>
+            </li>
+            <li>
+              <a href="tik-tok">
+                <img src="./assets/tik-tok (2).png" alt="x" width="30px" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <hr />
+      <ul class="last-list">
+        <li>USD</li>
+        <li>CA Transparency Act</li>
+        <li>Accessibility</li>
+        <li>Privacy</li>
+        <li>Terms</li>
+        <li>Do Not Sell or Share My Personal Information</li>
+      </ul>
+    </footer>
+    <script src="./profile.js"></script>
+  </body>
+</html>

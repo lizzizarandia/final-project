@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f1eeee;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.profile-container h2{
+    color: #8e1113;
+    font-family: "Original Surfer", sans-serif;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+.center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+#profile-information p {
+  font-size: 18px;
+  line-height: 25px;
+}
+ #edit-profile {
+  width: 180px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #b88c8d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#edit-profile:hover{
+    background-color: #f1cacb;
+    color: #8e1113;
+}
+.modal {
+  position:fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal-content {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.modal-content h3 {
+  text-align: center;
+  font-family: "Original Surfer", sans-serif;
+  color: #b88c8d;
+}
+
+.modal-content label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+  font-size: 16px;
+  color: #333;
+}
+.modal-content input {
+  padding: 8px 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+.modal-content button {
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+#save-profile {
+  background-color: #b88c8d;
+  color: white;
+}
+#save-profile:hover {
+  background-color: #a3777a;
+}
+
+#cancel-profile {
+  background-color: #ccc;
+  color: #333;
+}
+
+#cancel-profile:hover {
+  background-color: #999;
+}
